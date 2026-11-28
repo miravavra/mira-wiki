@@ -1,0 +1,6 @@
+// Syncthing: co se ze složky vaultu nesynchronizuje.
+// Soubor .stignore se mezi zařízeními nepřenáší. Na počítači Knihovníka
+// i na telefonu vytvoř stejný.
+
+// Git je jen na desktopu. Synchronizovaná složka .git by se mohla poškodit.
+.git

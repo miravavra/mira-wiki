@@ -1,0 +1,45 @@
+# Obsidian (kdyby se někdy zkoušel): stav oken a koš
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Velké binární soubory: pracovní soubory projektů patří do ~/Data/Mira/Projekty/,
+# kdyby se sem přesto dostaly, zálohuje je restic a Git drží jen historii textu
+*.stl
+*.3mf
+*.step
+*.stp
+*.f3d
+*.gcode
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.7z
+*.iso
+# Pokud repo nabobtná, odkomentuj (datasheety a fotky v raw/ pak zálohuje jen restic):
+# *.pdf
+# *.jpg
+# *.jpeg
+# *.png
+# *.heic
+
+# Tajemství (ESPHome, klíče, proměnné prostředí)
+secrets.yaml
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+
+# Syncthing (synchronizuje vault s Knihovníkem a inbox/ s telefonem)
+# Konflikty (*.sync-conflict-*) se záměrně neignorují, aby byly vidět ve VSCodiu.
+.stfolder/
+.stversions/
+
+# Systémové a dočasné soubory
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
